@@ -243,7 +243,7 @@ flowchart LR
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshwar0246&bg_color=120000&color=FF7A00&line=FF4500&point=FFFFFF&area=true&area_color=FF4500&hide_border=true&title_color=FF5A1F" width="100%" alt="Contribution activity graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshwar0246&bg_color=120000&color=FF7A00&line=FF4500&point=FFFFFF&area=true&area_color=FF4500&hide_border=true&title_color=FF5A1F" width="100%" 
 
 </div>
 
