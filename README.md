@@ -229,8 +229,6 @@ flowchart LR
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshwar0246&layout=compact&theme=dark&hide_border=true&bg_color=120000&title_color=FF5A1F&text_color=FFFFFF" width="48%" alt="Top languages">
-
 </div>
 
 ---
