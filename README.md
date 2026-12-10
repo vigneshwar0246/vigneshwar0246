@@ -1,4 +1,3 @@
-
 # I'M VIGNESHWAR T
 
 ### 🤖 AI / ML ENGINEER • 💻 FULL STACK DEVELOPER • 🚀 BUILDER
@@ -7,6 +6,7 @@
 
 <br>
 <img width="1983" height="793" alt="Vigneshwar AI Engineer Cyberpunk Dashboard" src="https://github.com/user-attachments/assets/542300c5-7c20-4930-9f74-ba81a0be958e" />
+
 <div align="center">
 <br><br>
 
@@ -224,24 +224,32 @@ flowchart LR
 # 📊 GITHUB STATS
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=vigneshwar0246&theme=dark&hide_border=true&ring=FF4500&fire=FF7A00&currStreakLabel=FF6A00&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FF5A1F&dates=AAAAAA&background=120000" width="70%" alt="GitHub streak stats">
+
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=vigneshwar0246&theme=dark&hide_border=true&ring=FF4500&fire=FF7A00&currStreakLabel=FF6A00&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FF5A1F&dates=AAAAAA&background=120000" width="70%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshwar0246&layout=compact&theme=dark&hide_border=true&bg_color=120000&title_color=FF5A1F&text_color=FFFFFF" width="48%" alt="Top languages">
 
 </div>
 
 ---
-## 🐟 My GitHub Koi
 
-<img src="koi/koi.gif" width="256" alt="My GitHub koi" />
+# 🐟 MY GITHUB KOI
+
+<div align="center">
+
+<img src="./koi/koi.gif" width="256" alt="My GitHub koi">
+
+</div>
+
+---
 
 # 📅 MY REAL CONTRIBUTIONS
 
 <div align="center">
 
 <img src="https://ghchart.rshah.org/FF5A1F/vigneshwar0246" width="100%" alt="vigneshwar0246's GitHub contribution chart">
-
-<br><br>
 
 </div>
 
