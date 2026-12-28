@@ -210,17 +210,6 @@ flowchart LR
 
 ---
 
-# 🔥 WHAT I'M WORKING ON NOW
-
-| 🎯 Focus | 📌 Status |
-|---|---|
-| ✈️ **AERION** engine twin: calibration, replay and validation gates | 🟢 Actively developing (most recent commits) |
-| 🤖 **JARVIS**: richer recruiter workflows on top of the RAG engine | 🟡 Iterating |
-| 🏥 **Health Hub Connect**: deeper report analysis and trends | 🟡 Iterating |
-| 🏭 **Pneumatic twin**: real IoT sensors / ESP32, LSTM, Grafana, edge AI | 🔵 Roadmap |
-
----
-
 # 📊 GITHUB STATS
 
 <div align="center">
